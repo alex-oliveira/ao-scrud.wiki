@@ -15,7 +15,7 @@ $ composer require alex-oliveira/ao-scrud
 ],
 ````
 
-# Samples
+# Utilization
 
 ## Controller
 ````
