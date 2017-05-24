@@ -21,8 +21,6 @@ $ composer require alex-oliveira/ao-scrud
 
 ## Samples
 
-Bellow, do you can see some fast samples, but if you need more information, do you can [**open the wiki**](https://github.com/alex-oliveira/ao-scrud/wiki).
-
 ### Controller
 ````
 namespace My\Controllers;
