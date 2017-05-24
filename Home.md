@@ -35,7 +35,7 @@ class UsersController extends ScrudController
     }
 }
 ````
-Discovery more about [**controllers**](https://github.com/alex-oliveira/ao-scrud/wiki/1\)-Controllers).
+Discover more about [**controllers**](https://github.com/alex-oliveira/ao-scrud/wiki/1\)-Controllers).
 
 ## Service
 ````
@@ -52,4 +52,4 @@ class UserService extends ScrudService
     }
 }
 ````
-Discovery more about [**services**](https://github.com/alex-oliveira/ao-scrud/wiki/2\)-Services).
+Discover more about [**services**](https://github.com/alex-oliveira/ao-scrud/wiki/2\)-Services).
