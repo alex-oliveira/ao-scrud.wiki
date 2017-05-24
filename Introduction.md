@@ -1,8 +1,4 @@
-# Ao-Scrud
-
-Resources for a Super CRUD with Laravel
-
-## Installation
+# Installation
 
 ### 1) Install
 ````
@@ -19,9 +15,9 @@ $ composer require alex-oliveira/ao-scrud
 ],
 ````
 
-## Application
+# Samples
 
-### Controller
+## Controller
 ````
 namespace My\Controllers;
 
@@ -39,8 +35,9 @@ class UsersController extends ScrudController
     }
 }
 ````
+Discovery more about [**controllers**](https://github.com/alex-oliveira/ao-scrud/wiki/1\)-Controllers).
 
-### Services
+## Service
 ````
 namespace MY\Services;
 
