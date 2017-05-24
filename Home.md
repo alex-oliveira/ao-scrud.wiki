@@ -52,3 +52,4 @@ class UserService extends ScrudService
     }
 }
 ````
+Discovery more about [**services**](https://github.com/alex-oliveira/ao-scrud/wiki/2\)-Services).
