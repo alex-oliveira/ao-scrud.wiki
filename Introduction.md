@@ -19,7 +19,7 @@ $ composer require alex-oliveira/ao-scrud
 ],
 ````
 
-## Use
+## Application
 
 ### Controller
 ````
