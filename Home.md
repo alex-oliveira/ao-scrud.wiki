@@ -21,7 +21,7 @@ $ composer require alex-oliveira/ao-scrud
 ````
 namespace My\Controllers;
 
-use AoScrud\Controllers\ScrudController;
+use AoScrud\ScrudController;
 use My\Services\UserService;
 
 class UsersController extends ScrudController
@@ -41,7 +41,7 @@ Discover more about [**controllers**](https://github.com/alex-oliveira/ao-scrud/
 ````
 namespace MY\Services;
 
-use AoScrud\Services\ScrudService;
+use AoScrud\ScrudService;
 use My\Models\User;
 
 class UserService extends ScrudService
