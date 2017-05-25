@@ -53,6 +53,34 @@ class UsersController extends Controller
 }
 ````
 
+## Router
+
+Se você quiser seguir o padrão, o AoScrud também lhe oferece uma forma mais rápida de escrever suas rotas. Normalmente, poderíamos ter que escrever nossas rotas assim:
+````
+Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
+    Route::get('/',             ['as' => 'index',   'uses' => 'UsersController@index']);
+    Route::get('/{id}',         ['as' => 'show',    'uses' => 'UsersController@show']);
+    Route::post('/',            ['as' => 'store',   'uses' => 'UsersController@store']);
+    Route::put('/{id}',         ['as' => 'update',  'uses' => 'UsersController@update']);
+    Route::put('/{id}/restore', ['as' => 'restore', 'uses' => 'UsersController@restore']);
+    Route::delete('/{id}',      ['as' => 'destroy', 'uses' => 'UsersController@destroy']);
+});
+````
+
+Mas com o AoScrud podemos escrever assim:
+````
+Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
+    AoScrud()->router('UsersController')->do();
+});
+````
+
+E caso você queira usar, ou não, apenas determinado caso você ainda pode usar os métodos **only()** e  **->exept()**
+````
+Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
+    AoScrud()->router('UsersController')->only(['index', 'show'])->do();
+});
+````
+
 ## Considerações
 
 Logicamente, você ainda pode adicionar seus próprios endpoints aos controllers, além de sobrescrever os herdados.
