@@ -24,19 +24,25 @@ class UsersController extends ScrudController
 
 ### Uso alternativo
 
-Se você não deseja expor todos os recursos padrões de um serviço que estende a classe ScrudService, ou se seu serviço implementa apenas alguns dos recursos o pacote, você pode implementar apenas os recursos desejados após estender a classe **BaseScrudController**.
+Se você não deseja expor todos os recursos padrões de um serviço que estende a classe ScrudService, ou se seu serviço implementa apenas alguns dos recursos do pacote, você pode implementar apenas os recursos desejados.
 
 ````
 namespace My\Controllers;
 
 use AoScrud\Actions\Index;
 use AoScrud\Actions\Show;
+use Illuminate\Routing\Controller;
 use My\Services\UserService;
 
-class UsersController extends BaseScrudController
-{
+class UsersController extends Controller
+{    
+    /**
+     * @var UserService
+     */
+    protected $service;
+
     use Index, Show;
-    
+
     /**
      * @param UserService $service
      */
