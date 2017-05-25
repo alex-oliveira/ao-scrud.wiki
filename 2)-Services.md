@@ -58,7 +58,7 @@ class UserService implements SearchResourceInterface
 
     public function __construct()
     {
-        $this->search = app()->make(SearchConfig::class);
+        $this->search = new SearchConfig();
         $this->search
             ->model(User::class)
             ->columns(['id', 'name'])
