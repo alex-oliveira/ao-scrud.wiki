@@ -50,8 +50,6 @@ class UserService extends ScrudService
     {
         parent::__construct();
 
-        // SEARCH //----------------------------------------------------------------------------------------------------
-
         $this->search
             ->model(User::class)
             ->columns(['id', 'name'])
