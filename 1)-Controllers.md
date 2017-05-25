@@ -105,7 +105,6 @@ AoScrud()->router('UsersController')->exept(['index', 'show'])->do();
     * **restore**: disponibiliza o recurso **restore** na url **'/{id}/restore'** para requisições **PUT**
     * **destroy**: disponibiliza o recurso **destroy** na url **'/{id}'** para requisições **DELETE**
 
-
 ## Considerações
 
 Logicamente, você ainda pode adicionar seus próprios endpoints aos controllers, além de sobrescrever os herdados.
