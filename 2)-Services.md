@@ -71,7 +71,9 @@ class UserService implements SearchResourceInterface
 }
 ````
 
-Discover more about config to
+## Considerações
+
+Você pode, normalmente, adicionar seus próprios recursos aos serviços, além de sobrescrever os herdados ou ainda utilizar os diversos callbacks disponíveis nos objetos de configuração. Sigua os links para saber mais sobre as configurações de 
 [**search**](https://github.com/alex-oliveira/ao-scrud/wiki/2.1\)-Search), 
 [**create**](https://github.com/alex-oliveira/ao-scrud/wiki/2.2\)-Create), 
 [**read**](https://github.com/alex-oliveira/ao-scrud/wiki/2.3\)-Read), 
