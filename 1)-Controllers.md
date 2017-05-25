@@ -69,6 +69,11 @@ Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
 
 Mas com o AoScrud podemos escrever assim:
 ````
+AoScrud()->config(['prefix' => 'users', 'as' => 'users.'])->router('UsersController')->do();
+````
+
+Ou assim, caso você quaira adicionar mais rotas ao grupo: 
+````
 Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
     AoScrud()->router('UsersController')->do();
 });
