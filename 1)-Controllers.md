@@ -74,12 +74,32 @@ Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
 });
 ````
 
-E caso você queira usar, ou não, apenas determinado caso você ainda pode usar os métodos **only()** e  **->exept()**
+Caso você **não tenha** ou simplesmente **não queira** disponibilizar todos os seis recursos padrões você pode usar os métodos **only()** e  **exept()**.
+
+### only()
+
+Com o only() você determina apenas quais recursos **você quer** disponibilizar, través de um array de strings.
 ````
-Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
-    AoScrud()->router('UsersController')->only(['index', 'show'])->do();
-});
+AoScrud()->router('UsersController')->only(['index', 'show'])->do();
 ````
+
+### exept()
+
+Com o exept() você determina apenas quais recursos **você não quer** disponibilizar.
+````
+AoScrud()->router('UsersController')->exept(['index', 'show'])->do();
+````
+
+### Atenção
+* O **only()** prevalecerá sob o **exept()** caso você tente usar os dois ao mesmo tempo.
+* As strings válidas para a configuração são:
+    * **index**: disponibiliza o recurso **search** na url **'/'** para requisições **GET**
+    * **show**: disponibiliza o recurso **read** na url **'/{id}'** para requisições **GET**
+    * **store**: disponibiliza o recurso **create** na url **'/{id}'** para requisições **POST**
+    * **update**: disponibiliza o recurso **update** na url **'/'** para requisições **PUT**
+    * **restore**: disponibiliza o recurso **restore** na url **'/{id}/restore'** para requisições **PUT**
+    * **destroy**: disponibiliza o recurso **destroy** na url **'/{id}'** para requisições **DELETE**
+
 
 ## Considerações
 
