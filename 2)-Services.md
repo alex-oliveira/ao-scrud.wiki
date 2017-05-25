@@ -7,7 +7,7 @@ Estendendo a classe **ScrudService** seu serviço herdará automaticamente os "r
 ````
 namespace My\Services;
 
-use AoScrud\Services\ScrudService;
+use AoScrud\ScrudService;
 use My\Models\User;
 
 class UserService extends ScrudService
@@ -47,9 +47,9 @@ A class **ScrudService** fornecerá todos os 6 recursos do pacote de uma só vez
 ````
 namespace My\Services;
 
-use AoScrud\Services\Configs\SearchConfig;
-use AoScrud\Services\Resources\SearchResource;
-use AoScrud\Services\Resources\SearchResourceInterface;
+use AoScrud\Configs\SearchConfig;
+use AoScrud\Resources\SearchResource;
+use AoScrud\Resources\SearchResourceInterface;
 use My\Models\User;
 
 class UserService implements SearchResourceInterface
