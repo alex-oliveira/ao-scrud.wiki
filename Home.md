@@ -1,6 +1,3 @@
-> asdasd
-> asdasd
-
 # Installation
 
 ### 1) Install
