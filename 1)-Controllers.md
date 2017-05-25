@@ -7,7 +7,7 @@ Se você deseja criar um controller para expor todos os recursos de um serviço 
 ````
 namespace My\Controllers;
 
-use AoScrud\Controllers\ScrudController;
+use AoScrud\ScrudController;
 use My\Services\UserService;
 
 class UsersController extends ScrudController
