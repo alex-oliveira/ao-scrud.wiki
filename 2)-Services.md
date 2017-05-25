@@ -4,7 +4,7 @@ Um serviço será considerado como um grupo de "recursos", relacionados a um mod
 
 Estendendo a classe **ScrudService** seu serviço herdará automaticamente os "recursos": **Search**, **Create**, **Read**, **Update**, **Destroy** e **Restore**. Após estender essa classe, é provável que a maior parte do trabalho fique a cerca de setar suas preferências para os objetos de configuração de cada recurso.   
 ````
-namespace MY\Services;
+namespace My\Services;
 
 use AoScrud\Services\ScrudService;
 use My\Models\User;
@@ -35,7 +35,7 @@ class UserService extends ScrudService
 
 A class **ScrudService** fornecerá todos os 6 recursos do pacote de uma só vez, mas você não é obrigado a utilizar todos e nem mesmo estender **ScrudService**. Desta forma se você deseja utilizar, por exemplo, exclusivamente o recurso **Search**, você pode fazer seu serviço implementá-lo diretamente.
 ````
-namespace MY\Services;
+namespace My\Services;
 
 use AoScrud\Services\Configs\SearchConfig;
 use AoScrud\Services\Resources\Search;
