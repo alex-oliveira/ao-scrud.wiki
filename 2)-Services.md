@@ -15,8 +15,6 @@ class UserService extends ScrudService
     {
         parent::__construct();
 
-        // SEARCH //----------------------------------------------------------------------------------------------------
-
         $this->search
             ->model(User::class)
             ->columns(['id', 'name'])
@@ -28,7 +26,15 @@ class UserService extends ScrudService
                 ]
             ]);
 
-        // TODO: WRITE YOUR OTHER CONFIGS
+        $this->read->...
+
+        $this->create->...
+
+        $this->update->...
+
+        $this->destroy->...
+
+        $this->restore->...
     }
 }
 ````
