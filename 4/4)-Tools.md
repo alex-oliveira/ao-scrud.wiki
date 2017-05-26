@@ -4,15 +4,13 @@ Aqui você encontrará algumas ferramentas utilizadas pelo AoScrud e que também
 
 
 
-***
-## AoScrud()->params()
+# AoScrud()->params()
 
 
 
 
 
-***
-## AoScrud()->router()
+# AoScrud()->router()
 Se você quiser seguir o padrão, o **AoScrud** também lhe oferece uma forma mais
 rápida de escrever suas rotas. Normalmente, poderíamos ter que escrever
 nossas rotas assim:
@@ -70,8 +68,7 @@ AoScrud()->router('UsersController')->exept(['index', 'show'])->do();
 
 
 
-***
-## Transaction
+# Transaction
 ````
 $t = AoScrud()->transaction()->begin();
 try {
@@ -126,5 +123,4 @@ class B
 
 
 
-***
-## AoScrud()->validate()
+# AoScrud()->validate()
