@@ -1,4 +1,4 @@
-## Configs
+# Configurações
 
 O **AoScrud** implementa seis recursos: **Search**, **Read**, **Create**, **Update**, **Destroy** e **Restore**. Cada
 recurso tem sua própria classe de configuração: **SearchConfig**, **ReadConfig**, **CreateConfig**, **UpdateConfig**,
@@ -31,7 +31,7 @@ mas, neste caso, a estrutura do parâmetro esperado para a configuração é com
 
 
 
-## Comportamentos Compartilhados
+# Comportamentos Compartilhados
 A grande maioria das **configurações de parâmetro** compartilham alguns comportamentos. Por exemplo, se você chamar o
 método principal de uma **configurações de parâmetro** sem passar parâmetros, você obterá a configuração atual.
 ````
@@ -75,19 +75,19 @@ $config->onExecute(function ($config) {
 
 
 
-## Configurações de Parâmetro
+# Configurações de Parâmetro
 Existem apenas duas **configurações de parâmetro** comuns a todas as classes de configuração: **Model** e **Data**;
 
-### Model
+## Model
 
-### Data
-
-
+## Data
 
 
 
 
-## Configurações de Evento
+
+
+# Configurações de Evento
 Existem oito **configurações de evento** possíveis para todos os recursos e na grande maioria dos casos eles terão
 praticamente o mesmo funcionamento.   
 

@@ -1,14 +1,10 @@
-É através dos controllers que os recursos de um serviço serão expostos aos
-utilizadores de sua API. Os controllers não são o coração do **AoScrud**
-(são os recursos dos serviços), mas como o pacote provoca uma forte
-padronização dos recursos que ele abrange, notou-se que dava pra economizar
-um pouquinho de tempo na criação de boa parte destes controllers, daí surgiu
-o **ScrudController**.
+Os recursos dos serviços são o coração do **AoScrud** e sua utilização costuma provocar controller extremamente enxutos
+e repetitivos. Como não gostamos de códigos repetitivos criamos o **ScrudController**, que em vários casos pode
+abstrair completamente toda sua lógica de controoler e economizar muitas linhas.
 
 ## Uso padrão
-Se você deseja criar um controller para expor todos os recursos de um serviço
-que estende a classe **ScrudService** você só precisa fazer este controller
-estender **ScrudController**, injetar o serviço no construtor e pronto!
+Se seu controller irá expor todos os recursos de um serviço que estende a classe **ScrudService**, você só precisa
+faze-lo estender a classe **ScrudController**, injetar o serviço no construtor e pronto!
 ````
 namespace My\Controllers;
 
@@ -28,9 +24,8 @@ class UsersController extends ScrudController
 ````
 
 ## Uso alternativo
-Se você não deseja expor todos os recursos padrão de um serviço que estende a
-classe **ScrudService**, ou se seu serviço implementa apenas alguns dos
-recursos do pacote, você pode implementar apenas os recursos desejados.
+Se você não deseja expor todos os recursos padrão de um serviço que estende **ScrudService**, ou se seu serviço
+implementa apenas alguns dos recursos do pacote, você pode fazer algo assim:
 ````
 namespace My\Controllers;
 
@@ -59,6 +54,4 @@ class UsersController extends Controller
 ````
 
 ## Considerações
-
-Logicamente, você ainda pode adicionar seus próprios endpoints aos controllers,
-além de sobrescrever os herdados.
+Logicamente, você ainda pode adicionar seus próprios endpoints aos controllers, além de sobrescrever os herdados.
