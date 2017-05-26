@@ -1,4 +1,18 @@
-# Router
+Aqui você encontrará algumas ferramentas utilizadas pelo AoScrud e que também pode ser útil para suas próprias implementações.
+
+
+
+
+
+***
+## AoScrud()->params()
+
+
+
+
+
+***
+## AoScrud()->router()
 Se você quiser seguir o padrão, o **AoScrud** também lhe oferece uma forma mais
 rápida de escrever suas rotas. Normalmente, poderíamos ter que escrever
 nossas rotas assim:
@@ -51,3 +65,66 @@ AoScrud()->router('UsersController')->exept(['index', 'show'])->do();
     * **update**: disponibiliza o recurso **update** na url **'/'** para requisições **PUT**
     * **restore**: disponibiliza o recurso **restore** na url **'/{id}/restore'** para requisições **PUT**
     * **destroy**: disponibiliza o recurso **destroy** na url **'/{id}'** para requisições **DELETE**
+
+
+
+
+
+***
+## Transaction
+````
+$t = AoScrud()->transaction()->begin();
+try {
+    
+    // WRITE HERE YOUR CODE //
+    
+} catch (\Exception $e) {
+    AoScrud()->transaction()->rollback($t);
+    throw $e;
+}
+Transaction()->commit($t);
+````
+
+Follow the sample and you not will have problems with nested transactions.
+````
+class A
+{
+    public function create($data)
+    {
+        $t = AoScrud()->transaction()->begin();
+        try {
+            $this->validate($data)
+            $this->save($data)
+        } catch (\Exception $e) {
+            AoScrud()->transaction()->rollback($t);
+            throw $e;
+        }
+        AoScrud()->transaction()->commit($t);
+    }
+}
+
+class B
+{
+    public function create($data)
+    {
+        $a = new A();
+        $t = AoScrud()->transaction()->begin();
+        try {
+            $a->create($data);
+            $this->validate($data)
+            $this->save($data)
+        } catch (\Exception $e) {
+            AoScrud()->transaction()->rollback($t);
+            throw $e;
+        }
+        AoScrud()->transaction()->commit($t);
+    }
+}
+````
+
+
+
+
+
+***
+## AoScrud()->validate()
