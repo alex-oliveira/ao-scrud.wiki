@@ -67,8 +67,7 @@ AoScrud()->router('UsersController')->exept(['index', 'show'])->do();
 
 
 
-
-# Transaction
+# AoScrud()->transaction()
 ````
 $t = AoScrud()->transaction()->begin();
 try {

@@ -50,9 +50,10 @@ $this->search->limit(10); // determina que apenas 10 itens devem ser retornados.
 ````
 
 Todas as **configurações de parâmetro** também permitem que o parâmetro seja uma **Closure**, que será resolvida em
-tempo de execução e deverá retornar um valor do mesmo tipo esperado em uma utilização normal da configuração.
+tempo de execução e deverá retornar um valor do mesmo tipo esperado em uma utilização normal da configuração. Quando
+processada uma Closure sempre receberá como primeiro parâmetro o próprio objeto de configuração. 
 ````
-$this->search->columns(function(){
+$this->search->columns(function($config){
     $columns = ['id', 'name', 'email'];
 
     if(auth()->user()->admin) // verifica se o usuáruio autenticado é administrador.
