@@ -9,7 +9,7 @@ configuração de cada recurso.
 ````
 namespace My\Services;
 
-use AoScrud\ScrudService;
+use AoScrud\Core\ScrudService;
 use My\Models\User;
 
 class UserService extends ScrudService
@@ -52,10 +52,10 @@ namespace My\Services;
 
 use AoScrud\Configs\SearchConfig;
 use AoScrud\Resources\SearchResource;
-use AoScrud\Resources\SearchResourceInterface;
+use AoScrud\Resources\Interfaces\ISearchResource;
 use My\Models\User;
 
-class UserService implements SearchResourceInterface
+class UserService implements ISearchResource
 {
     use SearchResource;
 

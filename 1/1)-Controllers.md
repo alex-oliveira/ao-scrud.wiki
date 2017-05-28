@@ -8,7 +8,7 @@ faze-lo estender a classe **ScrudController**, injetar o serviço no construtor 
 ````
 namespace My\Controllers;
 
-use AoScrud\ScrudController;
+use AoScrud\Core\ScrudController;
 use My\Services\UserService;
 
 class UsersController extends ScrudController
