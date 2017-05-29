@@ -27,13 +27,13 @@ Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
 
 Mas com o **AoScrud** podemos escrever assim:
 ````
-AoScrud()->config(['prefix' => 'users', 'as' => 'users.'])->router('UsersController')->do();
+AoScrud()->config(['prefix' => 'users', 'as' => 'users.'])->router('UsersController')->make();
 ````
 
 Ou assim, caso você quaira adicionar mais rotas ao grupo: 
 ````
 Route::group(['prefix' => 'users', 'as' => 'users.'], function () {
-    AoScrud()->router('UsersController')->do();
+    AoScrud()->router('UsersController')->make();
 });
 ````
 
@@ -45,13 +45,13 @@ os seis recursos padrão, você pode usar os métodos **only()** e  **exept()**.
 O **only()** determina apenas quais recursos **você quer** disponibilizar,
 través de um array de strings.
 ````
-AoScrud()->router('UsersController')->only(['index', 'show'])->do();
+AoScrud()->router('UsersController')->only(['index', 'show'])->make();
 ````
 
 ### Exept
 Já o **exept()** determina apenas quais **você não quer** disponibilizar.
 ````
-AoScrud()->router('UsersController')->exept(['index', 'show'])->do();
+AoScrud()->router('UsersController')->exept(['index', 'show'])->make();
 ````
 
 ### Observações

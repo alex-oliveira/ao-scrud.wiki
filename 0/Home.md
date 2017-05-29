@@ -14,3 +14,21 @@ $ composer require alex-oliveira/ao-scrud
     AoScrud\ServiceProvider::class,
 ],
 ````
+
+### 3) Configure "app/Exceptions/Handler.php" file
+````
+class Handler extends ExceptionHandler
+{
+    use \AoScrud\Core\ScrudHandler;
+    .
+    .
+    .
+    public function render($request, Exception $exception)
+    {
+        return $this->scrudRender($request, $exception);
+    }
+    .
+    .
+    .
+}
+````
